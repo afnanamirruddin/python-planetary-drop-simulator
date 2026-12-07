@@ -1,7 +1,7 @@
 # Planetary drop simulator
 
-[![tests](https://github.com/afnanamirruddin/python-planetary-drop-simulator/actions/workflows/tests.yml/badge.svg)](https://github.com/afnanamirruddin/python-planetary-drop-simulator/actions/workflows/tests.yml)
-[![Open planetary_drop_simulator.ipynb in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/afnanamirruddin/python-planetary-drop-simulator/blob/main/planetary_drop_simulator.ipynb)
+[![tests](https://github.com/byafnan/python-planetary-drop-simulator/actions/workflows/tests.yml/badge.svg)](https://github.com/byafnan/python-planetary-drop-simulator/actions/workflows/tests.yml)
+[![Open planetary_drop_simulator.ipynb in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/byafnan/python-planetary-drop-simulator/blob/main/planetary_drop_simulator.ipynb)
 
 A nested-loop exercise in physics. A ball is dropped on three planets with different gravity. For each planet the program tabulates how far the ball has fallen after each second, how far it fell in that second, and whether it has passed 0.15 km.
 
